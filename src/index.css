@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+  background-color: black;
+  color: white;
+}
+
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
